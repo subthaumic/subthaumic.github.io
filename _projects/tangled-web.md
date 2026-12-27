@@ -32,5 +32,5 @@ We get summaries of *which group of neurons does what, in which direction, under
 
 **Further reading & status.**  
 An informal description is available in my blog post: [The Tangled Web They Weave](https://open.substack.com/pub/subthaumic/p/the-tangled-web-they-weave).  
-Preprint on [arXiv](https://arxiv.org/abs/2611.00786); code, networks and results are in [neural-dsc](https://github.com/subthaumic/neural-dsc).
+Published in the [NeurReps 2026 proceedings](https://proceedings.mlr.press/v359/bleher26a.html), also on [arXiv](https://arxiv.org/abs/2611.00786); code, networks and results are in [neural-dsc](https://github.com/subthaumic/neural-dsc).
 As always, feedback very much welcome!
